@@ -4,6 +4,10 @@ baseurl: ""
 markdown: kramdown
 permalink: /blog/:title/
 
+# Leave math delimiters untouched so MathJax can render them client-side.
+kramdown:
+  math_engine: null
+
 # Keep generated files out of the published site.
 exclude:
   - Gemfile
