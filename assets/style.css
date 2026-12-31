@@ -40,6 +40,13 @@ main h1 {
     line-height: 1.2;
 }
 
+main img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1.5em auto;
+}
+
 .blog-index {
     list-style: none;
     padding: 0;
