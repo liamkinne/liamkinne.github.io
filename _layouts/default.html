@@ -34,6 +34,7 @@
     <body>
         <header>
             <a href="{{ '/' | relative_url }}">Home</a>
+            <a href="{{ '/blog/' | relative_url }}">Blog</a>
             {% if page.date %}
             <time datetime="{{ page.date | date: '%Y-%m-%d' }}"
                 >{{ page.date | date: '%Y-%m-%d' }}</time
