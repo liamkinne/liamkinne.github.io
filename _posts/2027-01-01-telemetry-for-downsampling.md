@@ -1,5 +1,6 @@
 ---
 title: Design Telemetry for Downsampling
+description: Embedded systems can't store every telemetry sample. Ways to downsample and still know what happened.
 date: 2027-01-01
 layout: default
 ---
