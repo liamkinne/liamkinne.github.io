@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-labelledby="bat-title bat-desc">
+    <title id="bat-title">Battery voltage samples, recorded and discarded</title>
+    <desc id="bat-desc">Battery voltage sampled every second over 40 seconds. Every fifth sample is recorded; the discarded samples between them include a sharp load transient that the recorded samples miss.</desc>
+    <style>
+        text {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                "Helvetica Neue", Helvetica, Arial, sans-serif;
+            fill: #6e6e73;
+            font-size: 12px;
+        }
+        .label {
+            fill: #6e6e73;
+            font-size: 12px;
+            letter-spacing: 0.01em;
+        }
+        .grid {
+            stroke: rgba(0, 0, 0, 0.08);
+            stroke-width: 1;
+        }
+        .axis {
+            stroke: #d2d2d7;
+            stroke-width: 1;
+        }
+        .bar {
+            fill: #0071e3;
+        }
+        .bar-removed {
+            fill: #d2d2d7;
+        }
+        .note {
+            fill: #6e6e73;
+            font-size: 11px;
+        }
+        .note-line {
+            stroke: #86868b;
+            stroke-width: 1;
+        }
+        @media (prefers-color-scheme: dark) {
+            text,
+            .label,
+            .note {
+                fill: #86868b;
+            }
+            .grid {
+                stroke: rgba(255, 255, 255, 0.12);
+            }
+            .axis {
+                stroke: #424245;
+            }
+            .bar {
+                fill: #0a84ff;
+            }
+            .bar-removed {
+                fill: #48484a;
+            }
+            .note-line {
+                stroke: #6e6e73;
+            }
+        }
+    </style>
+
+    <defs>
+        <clipPath id="plot-clip">
+            <rect x="64" y="18" width="556" height="194" />
+        </clipPath>
+    </defs>
+
+    <!-- Horizontal grid lines -->
+    <g>
+        <line class="grid" x1="64" y1="18" x2="620" y2="18" />
+        <line class="grid" x1="64" y1="82.66" x2="620" y2="82.66" />
+        <line class="grid" x1="64" y1="147.34" x2="620" y2="147.34" />
+    </g>
+
+    <!-- Bars: 40 samples, every 5th recorded -->
+    <g clip-path="url(#plot-clip)">
+        <rect class="bar" x="65.5" y="30.94" width="10.9" height="183.06" rx="2" />
+        <rect class="bar-removed" x="79.4" y="33.52" width="10.9" height="180.47" rx="2" />
+        <rect class="bar-removed" x="93.3" y="29.64" width="10.9" height="184.35" rx="2" />
+        <rect class="bar-removed" x="107.2" y="34.82" width="10.9" height="179.18" rx="2" />
+        <rect class="bar-removed" x="121.1" y="36.1" width="10.9" height="177.89" rx="2" />
+        <rect class="bar" x="135" y="38.7" width="10.9" height="175.3" rx="2" />
+        <rect class="bar-removed" x="148.9" y="37.4" width="10.9" height="176.59" rx="2" />
+        <rect class="bar-removed" x="162.8" y="41.28" width="10.9" height="172.71" rx="2" />
+        <rect class="bar-removed" x="176.7" y="39.98" width="10.9" height="174.01" rx="2" />
+        <rect class="bar-removed" x="190.6" y="43.86" width="10.9" height="170.13" rx="2" />
+        <rect class="bar" x="204.5" y="42.58" width="10.9" height="171.42" rx="2" />
+        <rect class="bar-removed" x="218.4" y="46.46" width="10.9" height="167.54" rx="2" />
+        <rect class="bar-removed" x="232.3" y="45.16" width="10.9" height="168.83" rx="2" />
+        <rect class="bar-removed" x="246.2" y="49.04" width="10.9" height="164.95" rx="2" />
+        <rect class="bar-removed" x="260.1" y="47.74" width="10.9" height="166.25" rx="2" />
+        <rect class="bar" x="274" y="51.62" width="10.9" height="162.37" rx="2" />
+        <rect class="bar-removed" x="287.9" y="50.34" width="10.9" height="163.66" rx="2" />
+        <rect class="bar-removed" x="301.8" y="54.22" width="10.9" height="159.78" rx="2" />
+        <rect class="bar-removed" x="315.7" y="52.92" width="10.9" height="161.07" rx="2" />
+        <rect class="bar-removed" x="329.6" y="56.8" width="10.9" height="157.19" rx="2" />
+        <rect class="bar" x="343.5" y="55.5" width="10.9" height="158.49" rx="2" />
+        <rect class="bar-removed" x="357.4" y="76.2" width="10.9" height="137.79" rx="2" />
+        <rect class="bar-removed" x="371.3" y="127.94" width="10.9" height="86.06" rx="2" />
+        <rect class="bar-removed" x="385.2" y="153.8" width="10.9" height="60.19" rx="2" />
+        <rect class="bar-removed" x="399.1" y="134.4" width="10.9" height="79.59" rx="2" />
+        <rect class="bar" x="413" y="59.38" width="10.9" height="154.61" rx="2" />
+        <rect class="bar-removed" x="426.9" y="61.98" width="10.9" height="152.02" rx="2" />
+        <rect class="bar-removed" x="440.8" y="64.56" width="10.9" height="149.43" rx="2" />
+        <rect class="bar-removed" x="454.7" y="67.14" width="10.9" height="146.85" rx="2" />
+        <rect class="bar-removed" x="468.6" y="69.74" width="10.9" height="144.26" rx="2" />
+        <rect class="bar" x="482.5" y="72.32" width="10.9" height="141.67" rx="2" />
+        <rect class="bar-removed" x="496.4" y="74.9" width="10.9" height="139.09" rx="2" />
+        <rect class="bar-removed" x="510.3" y="77.5" width="10.9" height="136.5" rx="2" />
+        <rect class="bar-removed" x="524.2" y="80.08" width="10.9" height="133.91" rx="2" />
+        <rect class="bar-removed" x="538.1" y="82.66" width="10.9" height="131.33" rx="2" />
+        <rect class="bar" x="552" y="85.26" width="10.9" height="128.74" rx="2" />
+        <rect class="bar-removed" x="565.9" y="87.84" width="10.9" height="126.15" rx="2" />
+        <rect class="bar-removed" x="579.8" y="90.42" width="10.9" height="123.57" rx="2" />
+        <rect class="bar-removed" x="593.7" y="93.02" width="10.9" height="120.98" rx="2" />
+        <rect class="bar-removed" x="607.6" y="95.6" width="10.9" height="118.39" rx="2" />
+    </g>
+
+    <!-- Baseline -->
+    <line class="axis" x1="64" y1="212" x2="620" y2="212" />
+
+    <!-- Annotation for the missed transient -->
+    <text class="note" x="390.65" y="44.58" text-anchor="middle">load transient</text>
+    <line class="note-line" x1="390.65" y1="49.89" x2="390.65" y2="150.88" />
+
+    <!-- Legend -->
+    <g>
+        <rect class="bar" x="470" y="21.99" width="10" height="6.64" rx="2" />
+        <text x="486" y="27.97">Recorded</text>
+        <rect class="bar-removed" x="548" y="21.99" width="10" height="6.64" rx="2" />
+        <text x="564" y="27.97">Discarded</text>
+    </g>
+
+    <!-- Y ticks -->
+    <g text-anchor="end">
+        <text x="54" y="212" dominant-baseline="middle">11.5</text>
+        <text x="54" y="147.34" dominant-baseline="middle">12.0</text>
+        <text x="54" y="82.66" dominant-baseline="middle">12.5</text>
+        <text x="54" y="18" dominant-baseline="middle">13.0</text>
+    </g>
+
+    <!-- X ticks -->
+    <g text-anchor="middle">
+        <line class="axis" x1="64" y1="212" x2="64" y2="215.32" />
+        <text x="64" y="231">0</text>
+        <line class="axis" x1="203" y1="212" x2="203" y2="215.32" />
+        <text x="203" y="231">10</text>
+        <line class="axis" x1="342" y1="212" x2="342" y2="215.32" />
+        <text x="342" y="231">20</text>
+        <line class="axis" x1="481" y1="212" x2="481" y2="215.32" />
+        <text x="481" y="231">30</text>
+        <line class="axis" x1="620" y1="212" x2="620" y2="215.32" />
+        <text x="620" y="231">40</text>
+    </g>
+
+    <!-- Axis labels -->
+    <text class="label" x="342" y="248" text-anchor="middle">Time (s)</text>
+    <text class="label" x="18" y="115" text-anchor="middle" transform="rotate(-90 18 115)">Battery voltage (V)</text>
+</svg>

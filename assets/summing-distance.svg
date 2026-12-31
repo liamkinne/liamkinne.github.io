@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-labelledby="sum-title sum-desc">
+    <title id="sum-title">Distance travelled over time</title>
+    <desc id="sum-desc">A line chart of distance travelled by a robot over four hours, sampled every 15 minutes at roughly 3 km/h, rising from 0 to 10.65 km with a few flat pauses.</desc>
+    <style>
+        text {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                "Helvetica Neue", Helvetica, Arial, sans-serif;
+            fill: #6e6e73;
+            font-size: 12px;
+        }
+        .label {
+            fill: #6e6e73;
+            font-size: 12px;
+            letter-spacing: 0.01em;
+        }
+        .grid {
+            stroke: rgba(0, 0, 0, 0.08);
+            stroke-width: 1;
+        }
+        .axis {
+            stroke: #d2d2d7;
+            stroke-width: 1;
+        }
+        .line {
+            fill: none;
+            stroke: #0071e3;
+            stroke-width: 2;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+        .dot {
+            fill: #0071e3;
+        }
+        @media (prefers-color-scheme: dark) {
+            text,
+            .label {
+                fill: #86868b;
+            }
+            .grid {
+                stroke: rgba(255, 255, 255, 0.12);
+            }
+            .axis {
+                stroke: #424245;
+            }
+            .line {
+                stroke: #0a84ff;
+            }
+            .dot {
+                fill: #0a84ff;
+            }
+        }
+    </style>
+
+    <!-- Horizontal grid lines -->
+    <g>
+        <line class="grid" x1="64" y1="45.71" x2="620" y2="45.71" />
+        <line class="grid" x1="64" y1="73.43" x2="620" y2="73.43" />
+        <line class="grid" x1="64" y1="101.14" x2="620" y2="101.14" />
+        <line class="grid" x1="64" y1="128.86" x2="620" y2="128.86" />
+        <line class="grid" x1="64" y1="156.57" x2="620" y2="156.57" />
+        <line class="grid" x1="64" y1="184.29" x2="620" y2="184.29" />
+    </g>
+
+    <!-- Line -->
+    <path class="line" d="M 64 212 L 98.75 202.99 L 133.5 191.21 L 168.25 191.21 L 203 178.05 L 237.75 168 L 272.5 155.88 L 307.25 155.88 L 342 144.79 L 376.75 131.28 L 411.5 121.93 L 446.25 109.46 L 481 109.46 L 515.75 98.72 L 550.5 85.55 L 585.25 75.85 L 620 64.42" />
+
+    <!-- Sample points -->
+    <g>
+        <circle class="dot" cx="64" cy="212" r="2.5" />
+        <circle class="dot" cx="98.75" cy="202.99" r="2.5" />
+        <circle class="dot" cx="133.5" cy="191.21" r="2.5" />
+        <circle class="dot" cx="168.25" cy="191.21" r="2.5" />
+        <circle class="dot" cx="203" cy="178.05" r="2.5" />
+        <circle class="dot" cx="237.75" cy="168" r="2.5" />
+        <circle class="dot" cx="272.5" cy="155.88" r="2.5" />
+        <circle class="dot" cx="307.25" cy="155.88" r="2.5" />
+        <circle class="dot" cx="342" cy="144.79" r="2.5" />
+        <circle class="dot" cx="376.75" cy="131.28" r="2.5" />
+        <circle class="dot" cx="411.5" cy="121.93" r="2.5" />
+        <circle class="dot" cx="446.25" cy="109.46" r="2.5" />
+        <circle class="dot" cx="481" cy="109.46" r="2.5" />
+        <circle class="dot" cx="515.75" cy="98.72" r="2.5" />
+        <circle class="dot" cx="550.5" cy="85.55" r="2.5" />
+        <circle class="dot" cx="585.25" cy="75.85" r="2.5" />
+        <circle class="dot" cx="620" cy="64.42" r="2.5" />
+    </g>
+
+    <!-- Baseline -->
+    <line class="axis" x1="64" y1="212" x2="620" y2="212" />
+
+    <!-- Y ticks -->
+    <g text-anchor="end">
+        <text x="54" y="212" dominant-baseline="middle">0</text>
+        <text x="54" y="184.29" dominant-baseline="middle">2</text>
+        <text x="54" y="156.57" dominant-baseline="middle">4</text>
+        <text x="54" y="128.86" dominant-baseline="middle">6</text>
+        <text x="54" y="101.14" dominant-baseline="middle">8</text>
+        <text x="54" y="73.43" dominant-baseline="middle">10</text>
+        <text x="54" y="45.71" dominant-baseline="middle">12</text>
+    </g>
+
+    <!-- X ticks -->
+    <g text-anchor="middle">
+        <line class="axis" x1="64" y1="212" x2="64" y2="215.32" />
+        <text x="64" y="231">0</text>
+        <line class="axis" x1="203" y1="212" x2="203" y2="215.32" />
+        <text x="203" y="231">1</text>
+        <line class="axis" x1="342" y1="212" x2="342" y2="215.32" />
+        <text x="342" y="231">2</text>
+        <line class="axis" x1="481" y1="212" x2="481" y2="215.32" />
+        <text x="481" y="231">3</text>
+        <line class="axis" x1="620" y1="212" x2="620" y2="215.32" />
+        <text x="620" y="231">4</text>
+    </g>
+
+    <!-- Axis labels -->
+    <text class="label" x="342" y="248" text-anchor="middle">Time (h)</text>
+    <text class="label" x="18" y="115" text-anchor="middle" transform="rotate(-90 18 115)">Distance (km)</text>
+</svg>

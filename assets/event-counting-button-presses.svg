@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-labelledby="evt-title evt-desc">
+    <title id="evt-title">Cumulative button presses over time</title>
+    <desc id="evt-desc">A step chart of cumulative button presses sampled once per second over 20 seconds, rising from 0 to 12 presses.</desc>
+    <style>
+        text {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                "Helvetica Neue", Helvetica, Arial, sans-serif;
+            fill: #6e6e73;
+            font-size: 12px;
+        }
+        .label {
+            fill: #6e6e73;
+            font-size: 12px;
+            letter-spacing: 0.01em;
+        }
+        .grid {
+            stroke: rgba(0, 0, 0, 0.08);
+            stroke-width: 1;
+        }
+        .axis {
+            stroke: #d2d2d7;
+            stroke-width: 1;
+        }
+        .line {
+            fill: none;
+            stroke: #0071e3;
+            stroke-width: 2;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+        .dot {
+            fill: #0071e3;
+        }
+        @media (prefers-color-scheme: dark) {
+            text,
+            .label {
+                fill: #86868b;
+            }
+            .grid {
+                stroke: rgba(255, 255, 255, 0.12);
+            }
+            .axis {
+                stroke: #424245;
+            }
+            .line {
+                stroke: #0a84ff;
+            }
+            .dot {
+                fill: #0a84ff;
+            }
+        }
+    </style>
+
+    <!-- Horizontal grid lines -->
+    <g>
+        <line class="grid" x1="64" y1="45.71" x2="620" y2="45.71" />
+        <line class="grid" x1="64" y1="73.43" x2="620" y2="73.43" />
+        <line class="grid" x1="64" y1="101.14" x2="620" y2="101.14" />
+        <line class="grid" x1="64" y1="128.86" x2="620" y2="128.86" />
+        <line class="grid" x1="64" y1="156.57" x2="620" y2="156.57" />
+        <line class="grid" x1="64" y1="184.29" x2="620" y2="184.29" />
+    </g>
+
+    <!-- Step line -->
+    <path class="line" d="M 64 212 H 119.6 V 198.14 H 175.2 V 170.43 H 258.6 V 156.57 H 314.2 V 115 H 369.8 V 101.14 H 453.2 V 73.43 H 508.8 V 59.57 H 592.2 V 45.71 H 620" />
+
+    <!-- Sample points -->
+    <g>
+        <circle class="dot" cx="64" cy="212" r="2.5" />
+        <circle class="dot" cx="91.8" cy="212" r="2.5" />
+        <circle class="dot" cx="119.6" cy="198.14" r="2.5" />
+        <circle class="dot" cx="147.4" cy="198.14" r="2.5" />
+        <circle class="dot" cx="175.2" cy="170.43" r="2.5" />
+        <circle class="dot" cx="203" cy="170.43" r="2.5" />
+        <circle class="dot" cx="230.8" cy="170.43" r="2.5" />
+        <circle class="dot" cx="258.6" cy="156.57" r="2.5" />
+        <circle class="dot" cx="286.4" cy="156.57" r="2.5" />
+        <circle class="dot" cx="314.2" cy="115" r="2.5" />
+        <circle class="dot" cx="342" cy="115" r="2.5" />
+        <circle class="dot" cx="369.8" cy="101.14" r="2.5" />
+        <circle class="dot" cx="397.6" cy="101.14" r="2.5" />
+        <circle class="dot" cx="425.4" cy="101.14" r="2.5" />
+        <circle class="dot" cx="453.2" cy="73.43" r="2.5" />
+        <circle class="dot" cx="481" cy="73.43" r="2.5" />
+        <circle class="dot" cx="508.8" cy="59.57" r="2.5" />
+        <circle class="dot" cx="536.6" cy="59.57" r="2.5" />
+        <circle class="dot" cx="564.4" cy="59.57" r="2.5" />
+        <circle class="dot" cx="592.2" cy="45.71" r="2.5" />
+        <circle class="dot" cx="620" cy="45.71" r="2.5" />
+    </g>
+
+    <!-- Baseline -->
+    <line class="axis" x1="64" y1="212" x2="620" y2="212" />
+
+    <!-- Y ticks -->
+    <g text-anchor="end">
+        <text x="54" y="212" dominant-baseline="middle">0</text>
+        <text x="54" y="184.29" dominant-baseline="middle">2</text>
+        <text x="54" y="156.57" dominant-baseline="middle">4</text>
+        <text x="54" y="128.86" dominant-baseline="middle">6</text>
+        <text x="54" y="101.14" dominant-baseline="middle">8</text>
+        <text x="54" y="73.43" dominant-baseline="middle">10</text>
+        <text x="54" y="45.71" dominant-baseline="middle">12</text>
+    </g>
+
+    <!-- X ticks -->
+    <g text-anchor="middle">
+        <line class="axis" x1="64" y1="212" x2="64" y2="215.32" />
+        <text x="64" y="231">0</text>
+        <line class="axis" x1="203" y1="212" x2="203" y2="215.32" />
+        <text x="203" y="231">5</text>
+        <line class="axis" x1="342" y1="212" x2="342" y2="215.32" />
+        <text x="342" y="231">10</text>
+        <line class="axis" x1="481" y1="212" x2="481" y2="215.32" />
+        <text x="481" y="231">15</text>
+        <line class="axis" x1="620" y1="212" x2="620" y2="215.32" />
+        <text x="620" y="231">20</text>
+    </g>
+
+    <!-- Axis labels -->
+    <text class="label" x="342" y="248" text-anchor="middle">Time (s)</text>
+    <text class="label" x="18" y="115" text-anchor="middle" transform="rotate(-90 18 115)">Button presses</text>
+</svg>

@@ -47,6 +47,20 @@ main img {
     margin: 1.5em auto;
 }
 
+main figure {
+    margin: 0 0 2em;
+}
+
+main figure img {
+    margin: 0 auto 0.5em;
+}
+
+main figcaption {
+    font-size: 0.85em;
+    opacity: 0.6 !important;
+    text-align: center;
+}
+
 .blog-index {
     list-style: none;
     padding: 0;
