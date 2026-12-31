@@ -4,6 +4,9 @@ baseurl: ""
 markdown: kramdown
 permalink: /blog/:title/
 
+# Interpret post dates in this timezone, regardless of where the site is built.
+timezone: Australia/Brisbane
+
 # Leave math delimiters untouched so MathJax can render them client-side.
 kramdown:
   math_engine: null
