@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-labelledby="env-title env-desc">
+    <title id="env-title">Minimum and maximum power over a day</title>
+    <desc id="env-desc">Three lines showing the real power of a solar-powered robot over 24 hours, oscillating between the recorded minimum and maximum envelope, ranging from about -1 kW at night to +1.4 kW at midday.</desc>
+    <style>
+        text {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                "Helvetica Neue", Helvetica, Arial, sans-serif;
+            fill: #6e6e73;
+            font-size: 12px;
+        }
+        .label {
+            fill: #6e6e73;
+            font-size: 12px;
+            letter-spacing: 0.01em;
+        }
+        .grid {
+            stroke: rgba(0, 0, 0, 0.08);
+            stroke-width: 1;
+        }
+        .axis {
+            stroke: #d2d2d7;
+            stroke-width: 1;
+        }
+        .band {
+            fill: rgba(0, 113, 227, 0.10);
+        }
+        .line-max {
+            fill: none;
+            stroke: #0071e3;
+            stroke-width: 2;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+        .line-min {
+            fill: none;
+            stroke: #30b0c7;
+            stroke-width: 2;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+        .line-real {
+            fill: none;
+            stroke: #6e6e73;
+            stroke-width: 1.2;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+        @media (prefers-color-scheme: dark) {
+            text,
+            .label {
+                fill: #86868b;
+            }
+            .grid {
+                stroke: rgba(255, 255, 255, 0.12);
+            }
+            .axis {
+                stroke: #424245;
+            }
+            .band {
+                fill: rgba(10, 132, 255, 0.16);
+            }
+            .line-max {
+                stroke: #0a84ff;
+            }
+            .line-min {
+                stroke: #64d2ff;
+            }
+            .line-real {
+                stroke: #98989d;
+            }
+        }
+    </style>
+
+    <!-- Horizontal grid lines -->
+    <g>
+        <line class="grid" x1="64" y1="24.93" x2="620" y2="24.93" />
+        <line class="grid" x1="64" y1="59.57" x2="620" y2="59.57" />
+        <line class="grid" x1="64" y1="94.21" x2="620" y2="94.21" />
+        <line class="grid" x1="64" y1="163.5" x2="620" y2="163.5" />
+        <line class="grid" x1="64" y1="198.14" x2="620" y2="198.14" />
+        <!-- Zero line -->
+        <line class="axis" x1="64" y1="128.86" x2="620" y2="128.86" />
+    </g>
+
+    <!-- Envelope band -->
+    <path class="band" d="M 64 153.11 L 87.17 156.57 L 110.33 155.19 L 133.5 157.96 L 156.67 153.8 L 179.83 149.64 L 203 135.79 L 226.17 111.54 L 249.33 90.75 L 272.5 69.96 L 295.67 52.64 L 318.83 38.79 L 342 31.86 L 365.17 35.32 L 388.33 45.71 L 411.5 63.04 L 434.67 83.82 L 457.83 104.61 L 481 125.39 L 504.17 142.71 L 527.33 151.03 L 550.5 155.19 L 573.67 153.11 L 596.83 156.57 L 620 153.8 L 620 188.44 L 596.83 191.21 L 573.67 187.06 L 550.5 189.83 L 527.33 184.29 L 504.17 178.74 L 481 166.96 L 457.83 153.11 L 434.67 135.79 L 411.5 118.46 L 388.33 104.61 L 365.17 94.21 L 342 90.75 L 318.83 97.68 L 295.67 111.54 L 272.5 125.39 L 249.33 142.71 L 226.17 160.04 L 203 177.36 L 179.83 185.67 L 156.67 191.21 L 133.5 194.68 L 110.33 189.83 L 87.17 192.6 L 64 187.75 Z" />
+
+    <!-- Real line (5x sample rate) -->
+    <path class="line-real" d="M 64 158.82 L 68.63 186.08 L 73.27 158.34 L 77.9 188.45 L 82.53 160.49 L 87.17 188.56 L 91.8 163.81 L 96.43 186.66 L 101.07 163.26 L 105.7 186.06 L 110.33 162.4 L 114.97 188.5 L 119.6 161.54 L 124.23 185.9 L 128.87 164.63 L 133.5 191.45 L 138.13 161.3 L 142.77 185.48 L 147.4 159.99 L 152.03 187.53 L 156.67 155.82 L 161.3 187.95 L 165.93 154.87 L 170.57 184.26 L 175.2 157.57 L 179.83 183.15 L 184.47 153.09 L 189.1 175.13 L 193.73 148.78 L 198.37 173 L 203 140.42 L 207.63 169.03 L 212.27 131.71 L 216.9 164.19 L 221.53 126.27 L 226.17 155.91 L 230.8 112.51 L 235.43 146.99 L 240.07 107.49 L 244.7 138.51 L 249.33 98.18 L 253.97 133.93 L 258.6 86.97 L 263.23 123.2 L 267.87 83.89 L 272.5 117.21 L 277.13 73.84 L 281.77 108.56 L 286.4 65.09 L 291.03 108.55 L 295.67 55.79 L 300.3 104.64 L 304.93 55.87 L 309.57 92.7 L 314.2 52.99 L 318.83 89.84 L 323.47 49.96 L 328.1 85.27 L 332.73 39.93 L 337.37 83.45 L 342 36.05 L 346.63 85.36 L 351.27 39.24 L 355.9 83.93 L 360.53 41.78 L 365.17 86.7 L 369.8 41.95 L 374.43 85.97 L 379.07 49.77 L 383.7 92.93 L 388.33 58.06 L 392.97 97.53 L 397.6 58.97 L 402.23 100.49 L 406.87 64.08 L 411.5 113.01 L 416.13 75.64 L 420.77 116.55 L 425.4 87.04 L 430.03 125.56 L 434.67 93.77 L 439.3 135.67 L 443.93 102.76 L 448.57 137.17 L 453.2 110.19 L 457.83 148.64 L 462.47 116 L 467.1 149.59 L 471.73 126.23 L 476.37 158.76 L 481 130.66 L 485.63 161.22 L 490.27 135.5 L 494.9 166.5 L 499.53 145.66 L 504.17 174.4 L 508.8 150.02 L 513.43 173.97 L 518.07 149.67 L 522.7 180.62 L 527.33 157.35 L 531.97 182.4 L 536.6 158.79 L 541.23 183.1 L 545.87 158.47 L 550.5 186.55 L 555.13 162.34 L 559.77 184.55 L 564.4 159.32 L 569.03 182.63 L 573.67 155.08 L 578.3 182.18 L 582.93 159.02 L 587.57 184.23 L 592.2 159.5 L 596.83 189.16 L 601.47 158.34 L 606.1 183.78 L 610.73 157.38 L 615.37 182.57 L 620 159.11" />
+
+    <!-- Max line -->
+    <path class="line-max" d="M 64 153.11 L 87.17 156.57 L 110.33 155.19 L 133.5 157.96 L 156.67 153.8 L 179.83 149.64 L 203 135.79 L 226.17 111.54 L 249.33 90.75 L 272.5 69.96 L 295.67 52.64 L 318.83 38.79 L 342 31.86 L 365.17 35.32 L 388.33 45.71 L 411.5 63.04 L 434.67 83.82 L 457.83 104.61 L 481 125.39 L 504.17 142.71 L 527.33 151.03 L 550.5 155.19 L 573.67 153.11 L 596.83 156.57 L 620 153.8" />
+
+    <!-- Min line -->
+    <path class="line-min" d="M 64 187.75 L 87.17 192.6 L 110.33 189.83 L 133.5 194.68 L 156.67 191.21 L 179.83 185.67 L 203 177.36 L 226.17 160.04 L 249.33 142.71 L 272.5 125.39 L 295.67 111.54 L 318.83 97.68 L 342 90.75 L 365.17 94.21 L 388.33 104.61 L 411.5 118.46 L 434.67 135.79 L 457.83 153.11 L 481 166.96 L 504.17 178.74 L 527.33 184.29 L 550.5 189.83 L 573.67 187.06 L 596.83 191.21 L 620 188.44" />
+
+    <!-- Legend -->
+    <g>
+        <line class="line-max" x1="80" y1="28.63" x2="96" y2="28.63" />
+        <text x="102" y="31.29">Max</text>
+        <line class="line-min" x1="140" y1="28.63" x2="156" y2="28.63" />
+        <text x="162" y="31.29">Min</text>
+        <line class="line-real" x1="200" y1="28.63" x2="216" y2="28.63" />
+        <text x="222" y="31.29">Real</text>
+    </g>
+
+    <!-- Baseline -->
+    <line class="axis" x1="64" y1="212" x2="620" y2="212" />
+
+    <!-- Y ticks -->
+    <g text-anchor="end">
+        <text x="54" y="198.14" dominant-baseline="middle">-1.0</text>
+        <text x="54" y="163.5" dominant-baseline="middle">-0.5</text>
+        <text x="54" y="128.86" dominant-baseline="middle">0</text>
+        <text x="54" y="94.21" dominant-baseline="middle">0.5</text>
+        <text x="54" y="59.57" dominant-baseline="middle">1.0</text>
+        <text x="54" y="24.93" dominant-baseline="middle">1.5</text>
+    </g>
+
+    <!-- X ticks -->
+    <g text-anchor="middle">
+        <line class="axis" x1="64" y1="212" x2="64" y2="215.32" />
+        <text x="64" y="231">0</text>
+        <line class="axis" x1="203" y1="212" x2="203" y2="215.32" />
+        <text x="203" y="231">6</text>
+        <line class="axis" x1="342" y1="212" x2="342" y2="215.32" />
+        <text x="342" y="231">12</text>
+        <line class="axis" x1="481" y1="212" x2="481" y2="215.32" />
+        <text x="481" y="231">18</text>
+        <line class="axis" x1="620" y1="212" x2="620" y2="215.32" />
+        <text x="620" y="231">24</text>
+    </g>
+
+    <!-- Axis labels -->
+    <text class="label" x="342" y="248" text-anchor="middle">Time (h)</text>
+    <text class="label" x="18" y="115" text-anchor="middle" transform="rotate(-90 18 115)">Power (kW)</text>
+</svg>

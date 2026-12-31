@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-labelledby="hist-title hist-desc">
+    <title id="hist-title">Histogram of solenoid on-time</title>
+    <desc id="hist-desc">Distribution of solenoid on-time from 0.1 to 5 seconds, peaking between 0.8 and 1.2 seconds with a long right tail.</desc>
+    <style>
+        text {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                "Helvetica Neue", Helvetica, Arial, sans-serif;
+            fill: #6e6e73;
+            font-size: 12px;
+        }
+        .label {
+            fill: #6e6e73;
+            font-size: 12px;
+            letter-spacing: 0.01em;
+        }
+        .grid {
+            stroke: rgba(0, 0, 0, 0.08);
+            stroke-width: 1;
+        }
+        .axis {
+            stroke: #d2d2d7;
+            stroke-width: 1;
+        }
+        .bar {
+            fill: #0071e3;
+        }
+        @media (prefers-color-scheme: dark) {
+            text,
+            .label {
+                fill: #86868b;
+            }
+            .grid {
+                stroke: rgba(255, 255, 255, 0.12);
+            }
+            .axis {
+                stroke: #424245;
+            }
+            .bar {
+                fill: #0a84ff;
+            }
+        }
+    </style>
+
+    <defs>
+        <clipPath id="plot-clip">
+            <rect x="64" y="18" width="556" height="194" />
+        </clipPath>
+    </defs>
+
+    <!-- Horizontal grid lines -->
+    <g>
+        <line class="grid" x1="64" y1="18" x2="620" y2="18" />
+        <line class="grid" x1="64" y1="82.66" x2="620" y2="82.66" />
+        <line class="grid" x1="64" y1="147.34" x2="620" y2="147.34" />
+    </g>
+
+    <!-- Bars: 20 bins spanning 0.1–5.0 s -->
+    <g clip-path="url(#plot-clip)">
+        <rect class="bar" x="66" y="180.96" width="23.8" height="33.03" rx="2" />
+        <rect class="bar" x="93.8" y="124.06" width="23.8" height="89.94" rx="2" />
+        <rect class="bar" x="121.6" y="67.14" width="23.8" height="146.85" rx="2" />
+        <rect class="bar" x="149.4" y="33.52" width="23.8" height="180.47" rx="2" />
+        <rect class="bar" x="177.2" y="49.04" width="23.8" height="164.95" rx="2" />
+        <rect class="bar" x="205" y="77.5" width="23.8" height="136.5" rx="2" />
+        <rect class="bar" x="232.8" y="105.94" width="23.8" height="108.05" rx="2" />
+        <rect class="bar" x="260.6" y="129.22" width="23.8" height="84.77" rx="2" />
+        <rect class="bar" x="288.4" y="147.34" width="23.8" height="66.66" rx="2" />
+        <rect class="bar" x="316.2" y="161.56" width="23.8" height="52.43" rx="2" />
+        <rect class="bar" x="344" y="173.2" width="23.8" height="40.79" rx="2" />
+        <rect class="bar" x="371.8" y="182.26" width="23.8" height="31.74" rx="2" />
+        <rect class="bar" x="399.6" y="188.72" width="23.8" height="25.27" rx="2" />
+        <rect class="bar" x="427.4" y="193.9" width="23.8" height="20.1" rx="2" />
+        <rect class="bar" x="455.2" y="197.78" width="23.8" height="16.22" rx="2" />
+        <rect class="bar" x="483" y="201.66" width="23.8" height="12.34" rx="2" />
+        <rect class="bar" x="510.8" y="204.24" width="23.8" height="9.75" rx="2" />
+        <rect class="bar" x="538.6" y="205.54" width="23.8" height="8.46" rx="2" />
+        <rect class="bar" x="566.4" y="206.82" width="23.8" height="7.17" rx="2" />
+        <rect class="bar" x="594.2" y="208.12" width="23.8" height="5.87" rx="2" />
+    </g>
+
+    <!-- Baseline -->
+    <line class="axis" x1="64" y1="212" x2="620" y2="212" />
+
+    <!-- Y ticks -->
+    <g text-anchor="end">
+        <text x="54" y="212" dominant-baseline="middle">0</text>
+        <text x="54" y="147.34" dominant-baseline="middle">50</text>
+        <text x="54" y="82.66" dominant-baseline="middle">100</text>
+        <text x="54" y="18" dominant-baseline="middle">150</text>
+    </g>
+
+    <!-- X ticks -->
+    <g text-anchor="middle">
+        <line class="axis" x1="64" y1="212" x2="64" y2="215.32" />
+        <text x="64" y="231">0.1</text>
+        <line class="axis" x1="166.12" y1="212" x2="166.12" y2="215.32" />
+        <text x="166.12" y="231">1</text>
+        <line class="axis" x1="279.59" y1="212" x2="279.59" y2="215.32" />
+        <text x="279.59" y="231">2</text>
+        <line class="axis" x1="393.06" y1="212" x2="393.06" y2="215.32" />
+        <text x="393.06" y="231">3</text>
+        <line class="axis" x1="506.53" y1="212" x2="506.53" y2="215.32" />
+        <text x="506.53" y="231">4</text>
+        <line class="axis" x1="620" y1="212" x2="620" y2="215.32" />
+        <text x="620" y="231">5</text>
+    </g>
+
+    <!-- Axis labels -->
+    <text class="label" x="342" y="248" text-anchor="middle">Solenoid on-time (s)</text>
+    <text class="label" x="18" y="115" text-anchor="middle" transform="rotate(-90 18 115)">Samples</text>
+</svg>
