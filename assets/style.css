@@ -30,6 +30,7 @@ header {
 
 footer {
     margin-top: 2em;
+    opacity: 0.6;
 }
 
 header time {
