@@ -57,7 +57,7 @@ main figure img {
 
 main figcaption {
     font-size: 0.85em;
-    opacity: 0.6 !important;
+    opacity: 0.6;
     text-align: center;
 }
 
