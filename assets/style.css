@@ -37,6 +37,13 @@ header time {
     margin-left: auto;
 }
 
+header a,
+header a:visited,
+main a,
+main a:visited {
+    color: LinkText;
+}
+
 main h1 {
     line-height: 1.2;
 }
